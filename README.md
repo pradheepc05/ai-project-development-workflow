@@ -2,7 +2,7 @@ agents.
 
 - Maintains task boards … files.
 
-## 2. First PDF — Generate six project documents
+## 1. First PDF — Generate six project documents
 
 For example, let's use your **AI Smart House Building Planner** final-year project.
 
@@ -54,7 +54,7 @@ project-documentation/
 
 These are your project's initial technical specifications.
 
-## 3. Second PDF — Maintain development continuity
+## 2. Second PDF — Maintain development continuity
 
 After receiving the six documents, start your project development.
 
@@ -88,7 +88,7 @@ Follow the uploaded workflow guide.
 Start by analyzing the project and preparing the development environment. Do not generate the entire application immediately.
 ```
 
-## 4. Recommended project folder structure
+## 3. Recommended project folder structure
 
 Combine both PDFs into one project repository.
 
@@ -128,7 +128,7 @@ AI-SMART-HOUSE-PLANNER/
 └── scripts/
 ```
 
-## 5. How to switch between AI coding agents
+## 4. How to switch between AI coding agents
 
 Imagine you start with Antigravity and later want to continue with Codex.
 
@@ -175,7 +175,7 @@ Do not recreate the project or repeat completed work.
 Continue from the verified progress, test your changes and update all continuity files.
 ```
 
-## 6. When should you use each PDF?
+## 5. When should you use each PDF?
 
 | Development stage | PDF to use |
 |---|---|
